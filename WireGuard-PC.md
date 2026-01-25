@@ -33,7 +33,7 @@
 2.  Нажмите кнопку **Подключить** (Activate).
 3.  Если подключение успешно, статус изменится на **Активен** (Active), и вы увидите зеленый щит.
 4.  В разделе "Передача" (Transfer) должны начать меняться цифры в полях "получено" и "отправлено" (rx / tx).
-![alt text](https://github.com/funnyr1p/client-instructions/WG/wg-pc-connect.png)
+![WireGuard PC connect](https://raw.githubusercontent.com/funnyr1p/client-instructions/refs/heads/main/WG/wg-pc-connect.png)
 
 ## 4\. Отключение
 
