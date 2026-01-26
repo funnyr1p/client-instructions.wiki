@@ -17,16 +17,14 @@
 ![WireGuard iOS config](https://raw.githubusercontent.com/funnyr1p/client-instructions/refs/heads/main/WG/wg-ios-save-to.png)
 ### Импорт файла
 
-1.  Сохраните файл конфигурации `.conf` в "Файлы" на вашем iPhone/iPad.
-![WireGuard iOS config](https://raw.githubusercontent.com/funnyr1p/client-instructions/refs/heads/main/WG/wg-ios-save-to.png)
-2.  Откройте приложение **WireGuard**.
-3.  Нажмите кнопку **Add a tunnel** (Добавить туннель) или значок **+** в правом верхнем углу.
+1.  Откройте приложение **WireGuard**.
+2.  Нажмите кнопку **Add a tunnel** (Добавить туннель) или значок **+** в правом верхнем углу.
 ![WireGuard iOS add config](https://raw.githubusercontent.com/funnyr1p/client-instructions/refs/heads/main/WG/wg-ios-add.png)
-4.  Выберите **Create from file or archive** (Создать из файла или архива).
+3.  Выберите **Create from file or archive** (Создать из файла или архива).
 ![WireGuard iOS config](https://raw.githubusercontent.com/funnyr1p/client-instructions/refs/heads/main/WG/wg-ios-add-conf.png)
-5.  Найдите и выберите ваш файл `.conf`.
-![WireGuard iOS config](https://raw.githubusercontent.com/funnyr1p/client-instructions/refs/heads/main/WG/wg-ios-tg-conf.png)
-6.  При запросе на добавление конфигурации VPN нажмите **Allow** (Разрешить) и введите код-пароль устройства.
+4.  Найдите и выберите ваш файл `.conf`.
+![WireGuard iOS config](https://raw.githubusercontent.com/funnyr1p/client-instructions/refs/heads/main/WG/wg-ios-conf-file.png)
+5.  При запросе на добавление конфигурации VPN нажмите **Allow** (Разрешить) и введите код-пароль устройства.
 ![WireGuard iOS config](https://raw.githubusercontent.com/funnyr1p/client-instructions/refs/heads/main/WG/wg-ios-allow.png)
 
 ## 3. Подключение
