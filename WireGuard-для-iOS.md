@@ -12,6 +12,7 @@
 
 Вам был предоставлен файл конфигурации `.conf` или QR-код.
 ![WireGuard iOS config](https://raw.githubusercontent.com/funnyr1p/client-instructions/refs/heads/main/WG/wg-ios-tg-conf.png)
+
 Сохраните конфигурацию `.conf` в "Файлы" на вашем iPhone/iPad или направть прямо в приложение WireGuard.
 ![WireGuard iOS config](https://raw.githubusercontent.com/funnyr1p/client-instructions/refs/heads/main/WG/wg-ios-save-to.png)
 ### Импорт файла
