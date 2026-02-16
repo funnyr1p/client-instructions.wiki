@@ -4,9 +4,9 @@
 
 ## 1\. Скачивание и установка
 
-1.  Перейдите на официальный сайт WireGuard: https://www.wireguard.com/install/
+1.  Перейдите на официальный сайт Anmezia WireGuard или [Github](https://github.com/amnezia-vpn/amnezia-client/releases/download/4.8.12.9/AmneziaVPN_4.8.12.9_x64.exe)
 2.  Нажмите на кнопку **Download Windows Installer** .
-3.  Запустите скачанный файл `wireguard-amd64-x.x.x`.
+3.  Запустите скачанный файл `AmneziaVPN-x.x.x`.
 4.  Разрешите приложению вносить изменения на вашем устройстве, если устройство запросит подтверждение. Установка пройдет быстро и автоматически.
 
 ## 2\. Настройка подключения
