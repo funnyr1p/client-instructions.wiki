@@ -5,7 +5,7 @@
 ## 1. Скачивание и установка
 
 1.  Откройте **App Store**.
-2.  Найдите приложение **WireGuard** или перейдите по [ссылке](https://apps.apple.com/us/app/amneziavpn/id1600529900).
+2.  Найдите приложение **Amnezia WireGuard** или перейдите по [ссылке](https://apps.apple.com/ru/app/amneziawg/id6478942365).
 3.  Нажмите **Загрузить** (GET).
 
 ## 2. Настройка подключения
